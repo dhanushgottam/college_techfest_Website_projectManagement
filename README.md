@@ -1,24 +1,51 @@
 # College Techfest Website — Project Management
 
-A project-management coursework repository for planning and documenting a College Techfest Website. The repository contains the project charter, scope, requirements, work breakdown structure (WBS), schedule, PERT/CPM analysis, risk register, cost estimates, and project closure notes.
+A Project Management coursework project focused on planning and developing a website for a college technical festival (Techfest). The repository combines the website source code with the project planning and management documentation.
 
 ## Project objectives
-- Plan a website that presents techfest events, schedules, announcements, and registration information.
-- Define project scope, deliverables, milestones, responsibilities, and constraints.
-- Apply project-management techniques including WBS, Gantt charts, PERT, critical path analysis, risk management, and cost estimation.
-- Maintain project documentation and evidence throughout the project lifecycle.
 
-## Proposed website modules
-- Home page with techfest overview and announcements
-- Events listing and event details
-- Participant registration / contact information
-- Schedule and venue information
-- Organiser / admin content management (subject to final scope)
+- Create a simple, responsive website to present the college Techfest.
+- Share event details, schedules, announcements, and contact information.
+- Apply Project Management concepts throughout the software development lifecycle.
+- Document scope, requirements, task breakdown, scheduling, risks, cost estimates, and project closure.
+
+## Website features
+
+- **Home:** Techfest introduction, highlights, and announcements.
+- **About:** Information about the festival and organisers.
+- **Events:** Event listings and descriptions.
+- **Schedule:** Event dates, timings, and venues.
+- **Contact:** Contact details and enquiry information.
+
+> Features may be adjusted to match the final approved project scope.
+
+## Technology stack
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure and content |
+| CSS3 | Styling, layout, and responsive design |
+| JavaScript | Client-side interactions and dynamic behaviour |
+
+This is a static front-end website; no backend framework is assumed in the current scope.
 
 ## Repository structure
-```
-.
+
+```text
+college_techfest_Website_projectManagement/
 ├── README.md
+├── index.html
+├── about.html
+├── events.html
+├── schedule.html
+├── contact.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+├── images/
+│   ├── logo.png
+│   └── event-images/
 ├── docs/
 │   ├── project_charter.md
 │   ├── project_scope.md
@@ -32,40 +59,43 @@ A project-management coursework repository for planning and documenting a Colleg
 │   ├── cost_estimation.md
 │   └── project_closure.md
 ├── diagrams/
-│   ├── wbs_diagram/
-│   ├── pert_diagram/
-│   ├── network_diagram/
-│   └── gantt_chart/
-├── design/
-│   ├── wireframes/
-│   └── ui_screenshots/
-├── website/
-│   ├── frontend/
-│   ├── backend/
-│   └── assets/
+│   ├── wbs/
+│   ├── pert/
+│   ├── network/
+│   └── gantt/
 └── reports/
 ```
 
-## Project lifecycle
-1. Initiation — define the problem, objectives, stakeholders, and project charter.
-2. Planning — finalise scope, requirements, WBS, schedule, dependencies, resources, budget, and risks.
-3. Execution — design and develop the website and prepare project deliverables.
-4. Monitoring and control — track progress against the baseline schedule, manage changes, and review quality.
-5. Closure — verify deliverables, document outcomes, and record lessons learned.
+## Project management activities
+
+1. **Initiation:** Identify the problem, objectives, stakeholders, and project charter.
+2. **Planning:** Define scope and requirements; prepare the WBS, schedule, PERT analysis, critical path, risk plan, and cost estimates.
+3. **Execution:** Design, develop, and test the Techfest website.
+4. **Monitoring and control:** Track progress against the schedule, review quality, and manage changes.
+5. **Closure:** Verify deliverables, document results, and record lessons learned.
+
+## Getting started
+
+1. Clone or download this repository.
+2. Open `index.html` in a web browser to view the website (once the website files have been added).
+3. Edit `css/style.css` to change the appearance.
+4. Edit `js/script.js` to add or update interactive behaviour.
+
+No package installation or build step is required for the basic HTML, CSS, and JavaScript version.
 
 ## Project information
+
 | Item | Details |
 |---|---|
 | Project | College Techfest Website |
 | Course | Project Management |
-| Repository | `dhanushgottam/college_techfest_Website_projectManagement` |
-| Status | Planning / documentation |
+| Repository | [college_techfest_Website_projectManagement](https://github.com/dhanushgottam/college_techfest_Website_projectManagement) |
+| Current focus | Website development and project documentation |
 
 ## Team
-Add team member names, roles, and responsibilities here.
 
-## Getting started
-Start with [Project Charter](docs/project_charter.md), then review the [Scope](docs/project_scope.md) and [Requirements](docs/requirements.md). Update each document as decisions are approved. Store diagrams, screenshots, and reports in their corresponding folders.
+Add the team members, roles, and responsibilities here.
 
 ## Notes
-This repository is a planning and documentation baseline. Update proposed features, dates, estimates, and responsibilities to match the team's approved project decisions. Do not treat placeholder estimates or schedules as final without team review.
+
+The folder structure above is the intended project structure. Update the pages, features, project dates, estimates, diagrams, and team details according to the team's approved decisions.
